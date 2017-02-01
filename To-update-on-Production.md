@@ -1,8 +1,8 @@
 ```
+heroku pg:backups:restore 'http://beitzprogramming.ml/bp/zb/latest_zikaronbasalon.dump' DATABASE_URL
 heroku run rake db:migrate
-```
-
-* To fix [this](https://trello.com/c/VQuA2deW) bug
-```
+heroku run hotfixes:send_users_to_last_year
 heroku run rake hotfixes:remove_dashes_in_phone_numbers
+heroku run rake hotfixes:add_place_ids_to_cities
+heroku run rake hotfixes:clean_duplicate_cities
 ```
