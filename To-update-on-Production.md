@@ -1,5 +1,5 @@
 ```
-heroku pg:backups:restore 'http://beitzprogramming.ml/bp/zb/latest_zikaronbasalon.dump' DATABASE_URL
+heroku pg:backups:restore 'http://someservername.com/latest_zikaronbasalon.dump' DATABASE_URL
 heroku run rake db:migrate
 heroku run hotfixes:send_users_to_last_year
 heroku run rake hotfixes:remove_dashes_in_phone_numbers
