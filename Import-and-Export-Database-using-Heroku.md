@@ -14,7 +14,7 @@ axel -n 9 -o latest_zikaronbasalon.dump -N -va `heroku pg:backups:public-url --a
 * Remember to take `zb_development_dev` from the `database.yml` file
 * `--clean` erases the local, first
 ```
-pg_restore --verbose --jobs=8 --clean --no-acl --no-owner  -U postgres -d zb_development_dev latest_zikaronbasalon.dump
+pg_restore --verbose --jobs=8 --clean --no-acl --no-owner  -U postgres -d zb_development_dev latest_zikaronbasalon.dump -h localhost
 ```
 * Make sure to run `bundler exec rake db:migrate` after
 * To finish up, run hotfixes:
