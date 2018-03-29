@@ -1,4 +1,4 @@
-### To Export from Remote
+### To Export from Remote (Note: This ensures the backup will be of latest version when downloading it)
 ```
 heroku pg:backups:capture
 heroku pg:backups:download
