@@ -26,7 +26,7 @@ bundler exec rake hotfixes:clean_duplicate_cities
  
 ### copy database from prod to staging
 ```
-heroku pg:copy zikaronbasalon::HEROKU_POSTGRESQL_ONYX_URL DATABASE_URL -r staging
+heroku pg:backups:restore `heroku pg:backups:public-url -r prod` DATABASE_URL -r staging
 ```
 
 See [here](https://devcenter.heroku.com/articles/heroku-postgres-import-export#export) for more
